@@ -30,5 +30,5 @@ Show and Tell: Your Top 3 Apps
 			Mobile
 4. **Best Fit Reason**
 	- Why is this platform appropriate?
-			
+			Mobile is the most appropriate platform for this application because of its build and portability, as this type of application acts like a personal notebook where you log and track your gym workouts or progress, and a mobile phone's compact design is perfect for these uses.
 
