@@ -5,13 +5,13 @@
 2. Identify major platform categories, and relate their applications to business needs.
 
 # Session 1
-#### [[START OF THE LESSON]]
+#### [[START OF THE LESSON M.01 - ITE401]]
 
-#### [[MAIN TASK TRY IT OUT (10 MINUTES)]]
+#### [[MAIN TASK TRY IT OUT M.01 - ITE401]]
 
 
 
-#### MAIN TASK: LET'S LEARN (1/5)
+#### [[MAIN TASK LET'S LEARN ]]
 ##### What are [[Platform Technologies]]?
 **Core Definition**
 	Hardware and software foundations supporting the development and operation of digital applications and services.
