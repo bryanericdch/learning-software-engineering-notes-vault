@@ -5,7 +5,7 @@
 2. Identify major platform categories, and relate their applications to business needs.
 
 # Session 1
-##### START OF THE LESSON (10 MINUTES)
+#### START OF THE LESSON (10 MINUTES)
 Show and Tell: Your Top 3 Apps
 1. **List Top 3**
 	- Facebook Messenger
@@ -17,7 +17,7 @@ Show and Tell: Your Top 3 Apps
 		Facebook Messenger is being used to communicate with other people, it lets us send messages to our friends, and receive a reply from them in great distances. Hevy automatically logs and keep tracks of my workout progress conveniently in a digital platform. Spotify provides ease-of-access to various songs anywhere.
 
 
-##### MAIN TASK: TRY IT OUT (10 MINUTES)
+#### MAIN TASK: TRY IT OUT (10 MINUTES)
 **Questions: Analyze One Tool Used This Week**
 1. **Real-World Need**
 	- What problem did technology solve?
@@ -32,3 +32,9 @@ Show and Tell: Your Top 3 Apps
 	- Why is this platform appropriate?
 			Mobile is the most appropriate platform for this application because of its build and portability, as this type of application acts like a personal notebook where you log and track your gym workouts or progress, and a mobile phone's compact design is perfect for these uses.
 
+
+#### MAIN TASK: LET'S LEARN (1/5)
+##### What are Platform Technologies?
+**Core Definition**
+	Hardware and software foundations supporting the development and operation of digital applications and services.
+	They power everyday digital services behind the scenes.
