@@ -1,3 +1,3 @@
-[[ITE 401 - M01 - a. Overview]]
+[[ITE 401 - M01]]
 
 
