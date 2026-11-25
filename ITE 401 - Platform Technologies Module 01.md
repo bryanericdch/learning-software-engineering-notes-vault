@@ -21,5 +21,14 @@ Show and Tell: Your Top 3 Apps
 **Questions: Analyze One Tool Used This Week**
 1. **Real-World Need**
 	- What problem did technology solve?
+			Disorganized, messy manual notetaking, and tracking of personal gym progress.
+2. **Digital Tool** 
+	- Which app or website did you use?
+			[[Hevy]]
+3. **Platform Category**
+	- Web, Mobile, Cloud, IoT, AI, Blockchain?
+			Mobile
+4. **Best Fit Reason**
+	- Why is this platform appropriate?
 			
 
