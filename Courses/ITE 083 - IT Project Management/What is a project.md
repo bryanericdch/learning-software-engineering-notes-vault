@@ -5,10 +5,10 @@ A project has defined outcome, limited resources, deliverables, and a deadline.
 
 There are two particularly important words in that definition.
 
-| **Word**  |                          **Meaning*                            |
+| **Word**  |                         **Meaning**                          |
 | :-------: | :----------------------------------------------------------: |
-| Tempora                  | It has a beginning and and                   .  |
-|  Uniq It aims to produce a particular product, service, or result. ce  ar  |
+| Temporary |                 It has a beginning and end.                  |
+|  Unique   | It aims to produce a particular product, service, or result. |
 
 
 ### Capstone application
