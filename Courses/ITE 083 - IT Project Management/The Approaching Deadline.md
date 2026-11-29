@@ -44,3 +44,27 @@ Problem validation and technical feasibility should receive immediate attention.
 
 ### Step 4. Establish an emergency recovery plan
 ![[Pasted image 20261129235128.png]]
+This is an illustrative emergency schedule. Proper problem validation may take longer than three days. If essential evidence cannot be obtained in time, consult your adviser, revise the proposal, or request an appropriate adjustment rather than fabricating findings.
+
+
+### Step 5. Monitor progress closely
+During normal circumstances, weekly meetings may be sufficient. During a deadline crisis, increase the frequency of progress monitoring.
+
+Set internal checkpoints, require specific outputs, and immediately address blockers. Communicate any serious risks to your adviser early.
+
+
+## Lesson to remember 
+**When everything feels urgent, prioritize the tasks that unblock other tasks.**
+
+
+### A decision-making framework you should memorize
+Whenever you encounter an unfamiliar management problem, remember **APEM**.
+#### A
+**Assess**
+	What is happening? What is the cause and impact?
+##### P
+**Plan**
+	What are our options, priorities, and resources?
+##### E
+**Execute**
+	
