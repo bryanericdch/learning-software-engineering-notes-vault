@@ -119,4 +119,20 @@ You should establish an early internal deadline for determining feasibility.
 
 
 ##### **Mistake 4 — Underestimating the impact of changing AI implementation**
-- 
+- The only thing we can focus on the remaining proposal was its AI implementation, so it would take less time to revise.
+
+This is an assumption that needs verification.
+
+Changing the AI implementation could also affect the system's objectives, requirements, datasets, features, budget, methodology, and even its research title.
+
+Before concluding that revision will take less time, conduct an impact assessment.
+
+In software project management, changing one component may affect several interconnected components.
+
+
+### How to improve your strategy
+Retain your parallel execution strategy but introduce a decision checkpoint.
+![[Pasted image 20261130004711.png]]This strategy introduces a **decision gate** — a predetermined point at which the team evaluates its findings and decides whether to continue, revise, or abandon an approach.
+
+
+![[Pasted image 20261130005147.png]]
