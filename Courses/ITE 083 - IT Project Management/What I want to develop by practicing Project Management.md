@@ -9,3 +9,8 @@ Competencies such as:
 - **Conflict management** (Handle disagreements professionally)
 - **Quality Management** (Maintain the quality of your deliverables)
 - **Progress monitoring** (Ensure members are fulfilling their responsibilities)
+
+
+
+Related link:
+[[ITE]]
