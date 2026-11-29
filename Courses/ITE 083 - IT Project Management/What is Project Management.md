@@ -9,4 +9,14 @@
 	- Example: Assigning members to research problems, existing systems, AI technologies and feasibility.
 3. **Motivating**
 	- Encourage members to contribute, collaborate and remain committed to the project.
-	- Example: 
+	- Example: Helping a struggling member overcome difficulties instead of immediately blaming them.
+4. **Controlling** 
+	- Monitor progress, identify deviations from the plan and take corrective action.
+	- Example: Detecting delayed documentation and adjusting task assignments before the deadline.
+
+Controlling does not mean controlling your members as people. It means controlling the project’s progress and ensuring that it remains aligned with its objectives.
+
+
+Related links:
+[[ITE 083 - M01]]
+
