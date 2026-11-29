@@ -13,4 +13,11 @@ A more organized approach would be:
 | AI research              | Possible AI implementations              |
 | SDG research             | Relevant SDGs and target alignment       |
 | Project Manager          | Consolidated and evaluated proposals     |
-Your team can now work toward a shared goal without 
+Your team can now work toward a shared goal without unnecessarily duplicating efforts.
+
+**PM principle**: Make the expected output clear before assigning the work.
+
+
+
+Related link:
+[[ITE 083 - M01]]
