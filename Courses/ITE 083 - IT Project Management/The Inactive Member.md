@@ -32,3 +32,13 @@ What happens if the member doesn’t respond? What happens to the unfinished tas
 	Follow up on the agreed deadline and document commitments.
 6. **Escalate if necessary**
 	If the behavior repeatedly continues, follow your team’s and adviser’s procedures.
+
+
+## Lesson to remember
+**Be empathetic toward the person, but remain accountable to the project.**
+Empathy and accountability should coexist.
+
+
+
+Related link:
+[[ITE 083 - M01]]
