@@ -13,3 +13,9 @@ These three terms are related but distinct.
 - Answers: What arrangements and adjustments do we need to make?
 
 
+Remember: **The charter establishes the project; the plan guides its execution.**
+
+
+
+Related link:
+[[ITE 083 - M01]]
