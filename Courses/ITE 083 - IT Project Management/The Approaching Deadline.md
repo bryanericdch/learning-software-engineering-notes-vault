@@ -67,4 +67,11 @@ Whenever you encounter an unfamiliar management problem, remember **APEM**.
 	What are our options, priorities, and resources?
 ##### E
 **Execute**
-	
+	Who will do what, and by when?
+##### M
+**Monitor**
+	Is the solution working? What needs adjustment?
+
+
+
+
