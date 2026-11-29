@@ -79,3 +79,44 @@ The existing proposal appears to be your strongest immediate opportunity, provid
 I would initially treat the existing proposal as the **primary strategy** and the new proposals as the **contingency strategy**.
 
 That does not necessarily mean assigning more people or working hours to the existing proposal.
+
+You need to distinguish three concepts:
+
+| Concept             | Meaning                                      |
+| ------------------- | -------------------------------------------- |
+| Priority            | How important the task is to project success |
+| Effort              | How much work the task requires              |
+| Resource allocation | How many people or resources are assigned    |
+A lower-priority task can legitimately require more resources than a higher-priority task.
+**Priority should be determined by value, urgency, dependencies, and risk — not workload alone.**
+
+
+##### **Mistake 2 — Delegating based solely on member preferences**
+- Those who want to work on a new proposal will do so…
+
+Considering your members' preferences is good for motivation. However, preferences should not be your only basis for delegation.
+
+Imagine that your strongest AI developer wants to work on new proposals, while the members who want to revise the existing proposal have little technical knowledge.
+
+You would have assigned people according to their preferences but not according to the project's needs.
+
+**Effective task delegation considers:**
+![[Pasted image 20261130003917.png]]
+
+Listen to your members' preferences, but make the final allocation based on the project's overall needs.
+
+
+##### **Mistake 3 — No defined timeline or checkpoint**
+You mentioned that you would monitor both teams, but you did not specify when they should submit their results.
+
+Remember that you only have five days.
+
+What happens if, on Day 4, your technical member discovers that the original AI implementation is impossible?
+
+At that point, you may not have enough time to recover.
+
+You should establish an early internal deadline for determining feasibility.
+
+
+##### **Mistake 4 — Underestimating the impact of changing AI implementation**
+- 
