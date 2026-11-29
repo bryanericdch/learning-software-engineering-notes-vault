@@ -32,4 +32,9 @@ Assuming our hypothetical project's primary objective is improving medical stude
 These classifications are illustrative. The actual priorities must depend on validated user needs, technical feasibility, and your team's capabilities.
 
 ## Lesson to remember 
-**A good PM does not simply reduce scope. A good PM prioriti
+**A good PM does not simply reduce scope. A good PM prioritizes scope based on value and feasibility**
+
+
+
+Related link:
+[[ITE 083 - M01]]
