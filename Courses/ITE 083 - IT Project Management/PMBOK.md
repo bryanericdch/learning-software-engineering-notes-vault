@@ -1,1 +1,9 @@
-**PMBOK** stands for ==**Project Management Body of Knowledge**==. It refers to the set of standard terminology, principles, and guidelines for managing projects, published by the [Project Management Institute](https://www.pmi.org/standards/pmbok) in _A Guide to the Project Management Body of Knowledge_ (_PMBOK Guide_). [[1](https://www.pmi.org/standards/pmbok), [2](https://www.wrike.com/project-management-guide/faq/what-is-pmbok-in-project-management/), [3](https://en.wikipedia.org/wiki/Project_Management_Body_of_Knowledge)]
+PMBOK stands for **Project Management Body of Knowledge**.
+
+It is a collection of project management knowledge, terminology, guidelines, and practices associated with the Project Management Institute (PMI).
+
+You can think of it as an important reference for understanding professional project management.
+
+
+Related link:
+[[ITE 083 - M01]]
