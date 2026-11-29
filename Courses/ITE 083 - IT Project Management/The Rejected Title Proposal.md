@@ -149,4 +149,10 @@ Notice that this is not fundamentally different from your answer. It simply intr
 
 
 
-## Key lessons to retain 
+## Key lessons to retain
+1. **Effort does not determine priority.**
+2. **Delegate based on competence as well as preference.**
+3. **Always establish checkpoints before the actual deadline.**
+4. **Assess the consequences of changes before implementing them.**
+5. **Maintain a primary strategy and a contingency strategy when appropriate.**
+
