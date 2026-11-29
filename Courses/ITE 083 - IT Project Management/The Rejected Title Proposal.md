@@ -46,3 +46,36 @@ That is a reasonable consideration when estimating workload and allocating resou
 
 
 **D. You included progress monitoring**
+	I would be monitoring both simultaneously
+In your previous exercises, one of your weaknesses was the absence of follow-up mechanisms.
+
+This time, you explicitly included monitoring.
+
+You have now demonstrated all four stages of our APEM framework.
+![[Pasted image 20261130002303.png]]
+
+
+
+### Your mistakes and areas for improvement
+##### **Mistake 1 — Prioritizing workload over strategic value**
+- We will place the preparation of new proposals with a slightly higher priority because it will start form 0.
+
+This is where I disagree with you approach.
+
+Your reasoning makes sense from a workload perspective, but **a task requiring more effort does not automatically make it more important.**
+
+Consider the two options.
+
+| Factor                | Existing proposal              | New proposal                          |
+| --------------------- | ------------------------------ | ------------------------------------- |
+| Previous work         | Already available              | Starts from scratch                   |
+| Adviser feedback      | Has acknowledged potential     | Not yet evaluated                     |
+| Innovation            | Some potential indicated       | Unknown                               |
+| Technical feasibility | Questionable AI implementation | Unknown                               |
+| Remaining workload    | Potentially lower              | Likely higher                         |
+| Main uncertainty      | Whether the AI can work        | Whether the entire proposal is viable |
+The existing proposal appears to be your strongest immediate opportunity, provided its AI implementation can be made feasible.
+
+I would initially treat the existing proposal as the **primary strategy** and the new proposals as the **contingency strategy**.
+
+That does not necessarily mean assigning more people or working hours to the existing proposal.
