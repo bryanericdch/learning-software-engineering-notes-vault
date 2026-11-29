@@ -12,7 +12,21 @@ There are two particularly important words in that definition.
 
 
 ### Capstone application
+##### Example project profile
+**Project goal**   —   Improve medical student’s learning experience 
+**Product**   —   AI-powered education web application.
+**Time constraint**   —   Capstone 1 and Capstone 2 deadlines.
+**Resources**   —   Team members, computers, datasets, APIs and hosting.
+**Deliverables**   —   Research manuscript, system prototype, documentation and working application.
+**Stakeholders**   —   Students, instructors, adviser and panelist
 
-| asdf |     |     |
-| ---- | --- | --- |
-|      |     |     |
+
+A project is more than just the application itself.
+It includes research, documentation, planning, development, testing, and presentation.
+
+
+
+
+
+Related link:
+[[ITE 083 - M01]]
