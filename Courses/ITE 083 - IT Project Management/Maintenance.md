@@ -8,3 +8,7 @@ For an AI system, maintenance may also involve responding to changes in AI provi
 As PM, you should help establish who will be responsible for maintaining the system, particularly if it will be handed over to a client after your capstone.
 
 Do not promise long-term support that your team cannot realistically provide.
+
+
+Related link:
+[[What is SDLC]]
