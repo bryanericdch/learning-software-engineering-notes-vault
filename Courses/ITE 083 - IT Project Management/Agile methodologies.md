@@ -9,3 +9,12 @@ Agile allows earlier feedback, adaptation to changing requirements, iterative  t
 
 ## Disadvantages
 It requires consistent communication, active stakeholder participation, disciplined prioritization, and effective coordination. Without these, frequent changes may become uncontrolled scope creep.
+
+Your module describes Agile as foregoing documentation. In practice, this should be understood as reducing unnecessary documentation rather than eliminating documentation altogether.
+
+For your capstone, required research documents and technical documentation must still be produced.
+
+
+
+Related link:
+[[ITE 083 - M02]]
