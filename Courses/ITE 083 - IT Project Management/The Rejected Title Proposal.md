@@ -158,3 +158,5 @@ Notice that this is not fundamentally different from your answer. It simply intr
 
 
 
+Related link:
+[[The Approaching Deadline]]
