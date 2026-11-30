@@ -156,3 +156,5 @@ Notice that this is not fundamentally different from your answer. It simply intr
 4. **Assess the consequences of changes before implementing them.**
 5. **Maintain a primary strategy and a contingency strategy when appropriate.**
 
+
+
