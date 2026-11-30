@@ -22,7 +22,15 @@ Ensure that requirements are based on actual user needs, facilitate interviews, 
 
 You must also ensure that requirements are understandable and testable.
 
-| Poor requirement           | Improved requirement                                                                               |
-| -------------------------- | -------------------------------------------------------------------------------------------------- |
-| The system should be fast. | The system should display the student dashboard within three seconds under agreed test conditions. |
-| The AI should b            |                                                                                                    |
+| Poor requirement                    | Improved requirement                                                                                                     |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| The system should be fast.          | The system should display the student dashboard within three seconds under agreed test conditions.                       |
+| The AI should be accurate.          | AI-generated questions should be evaluated by qualified subject-matter reviewers against an agreed correctness standard. |
+| The system should be user-friendly. | Representative users should be able to complete specified tasks during usability testing.                                |
+The numerical performance target is illustrative, not a requirement prescribed by your module.
+**A poorly defined requirement eventually becomes a difficult development and testing problem.**
+
+
+
+Related link:
+[[What is SDLC]]
