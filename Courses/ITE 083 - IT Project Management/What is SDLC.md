@@ -17,3 +17,25 @@ Your module identifies nine phases across pages 2–4. Other references may comb
 ## Phase 7. [[Maintenance]]
 ## Phase 8. [[Evaluation]]
 ## Phase 9. [[Disposal]]
+
+
+## **SDLC interactive phase explorer**
+
+Use this as a quick reference whenever you need to determine your responsibilities during a particular development phase.
+![[Pasted image 20261130185657.png]]
+
+![[Pasted image 20261130185713.png]]
+
+![[Pasted image 20261130185727.png]]
+
+![[Pasted image 20261130185739.png]]
+
+![[Pasted image 20261130185750.png]]
+
+![[Pasted image 20261130185801.png]]
+
+![[Pasted image 20261130185810.png]]
+
+![[Pasted image 20261130185820.png]]
+
+![[Pasted image 20261130185830.png]]
