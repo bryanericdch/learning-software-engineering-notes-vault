@@ -13,3 +13,10 @@ During **analysis**, your team investigates why existing study materials are ins
 During **design**, your team decides how the AI quiz generator, database, learning dashboard, and user interfaces will satisfy those requirements.
 
 Skipping analysis may result in designing an excellent solution to the wrong problem.
+
+
+
+
+Related link:
+[[ITE 083 - M02]]
+
