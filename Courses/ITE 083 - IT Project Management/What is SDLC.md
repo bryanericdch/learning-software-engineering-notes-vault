@@ -1,0 +1,7 @@
+The **Systems Development Life Cycle** is a structured process used to plan, design, develop, test, deploy, maintain, and eventually retire an information system.
+
+It provides a framework that helps development teams organize their activities throughout the system's existence.
+
+Your module identifies nine phases across pages 2–4. Other references may combine these into fewer phases, but we'll follow the nine-phase structure used in your learning material.
+
+![[Pasted image 20261130171825.png]]

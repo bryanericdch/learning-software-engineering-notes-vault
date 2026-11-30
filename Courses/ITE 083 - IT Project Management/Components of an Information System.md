@@ -8,3 +8,8 @@ Imagine your team proposes a technically impressive AI application. However, you
 Even if the software works perfectly, the overall information system may fail.
 
 A PM must evaluate the entire environment in which the software will operate, not just its code.
+
+
+
+Related link:
+[[ITE 083 - M02]]
