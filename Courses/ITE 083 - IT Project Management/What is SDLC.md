@@ -39,3 +39,9 @@ Use this as a quick reference whenever you need to determine your responsibiliti
 ![[Pasted image 20261130185820.png]]
 
 ![[Pasted image 20261130185830.png]]
+
+
+
+
+Related link:
+[[ITE 083 - M02]]
