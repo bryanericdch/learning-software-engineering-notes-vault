@@ -15,3 +15,9 @@ The module highlights the following characteristics of OOAD:
 Imagine your system has reusable notification component.
 
 Instead of developing separate notification functionality for quiz reminders, announcements, and instructor feedback, your developers could design a component that supports multiple notification scenarios.
+
+
+
+Related link:
+[[ITE 083 - M02]]
+
