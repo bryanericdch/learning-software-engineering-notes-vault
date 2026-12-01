@@ -18,3 +18,4 @@ These criteria are illustrative. Your actual criteria must be adapted to your pr
 
 -------
 [[ITE 083 - M02]]
+#project-management #essentials 

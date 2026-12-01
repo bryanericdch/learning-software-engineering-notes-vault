@@ -75,3 +75,4 @@ Within five days, we would prepare a justified methodology proposal, including a
 ---
 [[ITE 083 - M02]]
 
+#project-management #situational-exercise #assessment 

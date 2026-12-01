@@ -21,3 +21,6 @@ Requirement stability, regulatory constraints, stakeholder availability, technic
 
 Related link:
 [[ITE 083 - M02]]
+
+tags
+#project-management #methodology #comparison

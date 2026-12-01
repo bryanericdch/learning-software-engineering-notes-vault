@@ -11,3 +11,4 @@ This is why proper preliminary analysis and requirements gathering matter.
 
 -------
 [[ITE 083 - M02]]
+#project-management #essentials 

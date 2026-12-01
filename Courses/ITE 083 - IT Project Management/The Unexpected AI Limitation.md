@@ -120,3 +120,9 @@ We would reserve the remaining two weeks for implementation, integration, testin
 
 **Lesson to remember: The most advanced technical solution is not necessarily the most appropriate solution.**
 
+
+
+
+
+[[ITE 401 - M02]]
+#project-management #situational-exercise #assessment 
