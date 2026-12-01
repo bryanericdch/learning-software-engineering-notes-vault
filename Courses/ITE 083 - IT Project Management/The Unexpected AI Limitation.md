@@ -2,3 +2,34 @@ Your approved system relies on AI-generated medical practice questions. During d
 **How would you assess the situation, coordinate your team, determine an appropriate solution and protect the project's quality and schedule?**
 
 We will assess whether what and how large would our entire system could change if we replace the entire AI implementation. As the one who is accountable for the entire project, I would disregard and will not tolerate ignorance on the errors as it will compromise our project quality and accuracy. An entire week would be going on that study of replacing the entire AI implementation, half of it would be assessing changes. If the impact is large, I suggest to train our own AI model focused on the medical field. If low, then we can spend half of that week to restructure our AI implementation. 
+
+
+
+## What you did right
+**A. You demonstrated professional integrity**
+	`I would disregard and will not tolerate ignorance on the errors as it will compromise our project quality and accuracy.`
+You correctly rejected the suggestion to conceal known errors.
+
+This demonstrates accountability, quality management, professional ethics and concern for the intended users.
+
+In a medical education system, inaccurate AI-generated information could negatively affect students' understanding. Even if the application is not used for actual diagnosis, correctness remains essential.
+
+**B. You applied impact analysis**
+	`We will assess whether what and how large would our entire system could change if we replace the entire AI implementation.`
+This is particularly encouraging because impact assessment was one of your identified weaknesses in Module 1.
+
+You now recognize that replacing a technical component can affect the entire system.
+
+![[Pasted image 20261201172138.png]]
+
+**C. You allocated time for investigation**
+Rather than immediately replacing the AI, you reserved time to evaluate the consequences.
+
+This demonstrates more structured planning than your initial Module 1 responses.
+
+
+## Your mistakes
+#### Mistake 1 — Assessing the impact before identifying the root cause
+You immediately focused on the possibility of replacing the AI implementation.
+
+However, you haven't established why the AI produces incorrect questions.

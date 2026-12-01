@@ -70,3 +70,12 @@ I would assign our researchers to investigate medical students' learning difficu
 After the first one to two days, we would evaluate the findings and determine whether to continue, revise or abandon the concept based on user needs, innovation and feasibility.
 
 We would then allocate the remaining time to refining the proposal, completing documentation and preparing for consultation.
+
+
+**Lesson to remember: Start with the problem, evaluate the solution, and then validate the technology.**
+
+
+
+
+---------
+[[ITE 083 - M02]]
