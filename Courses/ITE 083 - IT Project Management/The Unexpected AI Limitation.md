@@ -59,3 +59,48 @@ It may require substantial datasets, computing resources, specialized AI knowled
 
 Consider the following options before committing.![[Pasted image 20261201172621.png]]
 
+
+### Understanding three possible AI approaches
+
+| Approach              | Description                                                                     |
+| --------------------- | ------------------------------------------------------------------------------- |
+| RAG                   | Provides relevant reference material to an existing AI model during generation. |
+| Fine-tuning           | Further trains an existing model using specialized examples.                    |
+| Training from scratch | Creates model parameters through an extensive training process.                 |
+For a student capstone with three weeks remaining, improving an existing implementation, using trusted source materials, introducing human verification, or evaluating alternative pretrained models would generally be more practical starting points.
+
+None of these methods automatically guarantees medical correctness.
+
+
+#### Mistake 3 — No measurable quality criteria
+You correctly identified inaccurate questions as unacceptable, but you did not explain how the team would determine whether its revised implementation was sufficiently improved.
+
+You need a testing strategy.
+
+For example:
+
+| Evaluation criterion | What to examine                                      |
+| -------------------- | ---------------------------------------------------- |
+| Factual correctness  | Are the medical statements accurate?                 |
+| Answer correctness   | Does the selected correct answer match the question? |
+| Relevance            | Does the question align with the learning material?  |
+| Clarity              | Is the question understandable and unambiguous?      |
+| Source grounding     | Is the question supported by approved references?    |
+
+Qualified instructors or subject-matter experts should help establish the acceptance criteria.
+
+
+#### Mistake 4 — The documentation also requires immediate correction
+Your documentation already claims that the AI is a reliable quiz generator.
+
+Since the team has discovered evidence contradicting that claim, you should revise it to accurately reflect the current system's limitations.
+
+Don't wait until the technical problem is fixed before correcting unsupported statements.
+
+
+## A better approach
+![[Pasted image 20261201173900.png]]
+
+
+**Proposed three-week recovery plan**
+![[Pasted image 20261201174006.png]]
