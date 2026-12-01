@@ -42,3 +42,31 @@ This is the most significant weakness in your answer.
 Dataset availability is an important feasibility consideration, but it should not become the primary reason for selecting a problem.
 ![[Pasted image 20261201170056.png]]
 
+#### Mistake 3 — Assuming that the original concept must be retained
+You mentioned retaining the same concept while changing its direction.
+
+What if the investigation reveals that AR is unnecessary? What if medical students prefer another form of learning assistance?
+
+You should be willing to abandon the technology itself if it does not contribute to solving the problem.
+
+
+#### Mistake 4 — No task delegation or defined outputs
+You allocated one day for investigation, but you did not establish who would investigate, how they would investigate, or what evidence they must produce.
+
+A deadline without an expected deliverable is an incomplete management instruction.
+
+
+## A better approach
+With four days remaining before consultation, I would organize parallel activities.![[Pasted image 20261201170749.png]]
+
+A one-day investigation can provide preliminary findings, but it may not be sufficient for comprehensive validation. Communicate any remaining uncertainties to your adviser.
+
+
+### What a 10/10 answer could look like
+First, I would review our statement of the problem and identify unsupported assumptions. I would temporarily suspend full prototype development and prioritize problem validation.
+
+I would assign our researchers to investigate medical students' learning difficulties through available literature and stakeholder consultations, while our technical members assess the preliminary feasibility of AR and AI implementation.
+
+After the first one to two days, we would evaluate the findings and determine whether to continue, revise or abandon the concept based on user needs, innovation and feasibility.
+
+We would then allocate the remaining time to refining the proposal, completing documentation and preparing for consultation.
