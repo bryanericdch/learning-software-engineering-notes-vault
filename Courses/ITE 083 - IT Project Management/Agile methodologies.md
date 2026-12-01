@@ -18,3 +18,6 @@ For your capstone, required research documents and technical documentation must 
 
 Related link:
 [[ITE 083 - M02]]
+
+tags 
+#project-management #methodology 

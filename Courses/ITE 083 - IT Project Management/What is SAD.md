@@ -20,3 +20,6 @@ Skipping analysis may result in designing an excellent solution to the wrong pro
 Related link:
 [[ITE 083 - M02]]
 
+
+tags
+#project-management #main-lesson #analysis #design

@@ -42,3 +42,6 @@ Empathy and accountability should coexist.
 
 Related link:
 [[ITE 083 - M01]]
+
+tags
+#project-management #situational-exercise #assessment

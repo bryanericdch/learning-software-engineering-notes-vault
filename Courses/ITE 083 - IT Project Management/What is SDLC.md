@@ -45,3 +45,6 @@ Use this as a quick reference whenever you need to determine your responsibiliti
 
 Related link:
 [[ITE 083 - M02]]
+
+tags
+#project-management #main-lesson #system

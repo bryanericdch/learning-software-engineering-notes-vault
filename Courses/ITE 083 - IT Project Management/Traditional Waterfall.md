@@ -21,3 +21,6 @@ However, this does not mean your internal software development must strictly fol
 
 Related link:
 [[ITE 083 - M02]]
+
+tags
+#project-management #methodology 

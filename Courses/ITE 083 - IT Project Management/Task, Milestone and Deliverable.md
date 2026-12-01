@@ -12,3 +12,6 @@ Think of tasks as the work, deliverables as the outputs, and the milestones as s
 
 Related link:
 [[ITE 083 - M01]]
+
+tags
+#project-management #essentials

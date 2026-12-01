@@ -26,3 +26,6 @@ This is a fundamental concept you must understand as a PM: **systems are interco
 
 Related link:
 [[ITE 083 - M02]]
+
+tags
+#project-management #main-lesson 

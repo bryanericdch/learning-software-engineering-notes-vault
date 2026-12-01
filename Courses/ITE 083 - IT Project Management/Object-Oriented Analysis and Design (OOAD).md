@@ -21,3 +21,5 @@ Instead of developing separate notification functionality for quiz reminders, an
 Related link:
 [[ITE 083 - M02]]
 
+tags
+#project-management #methodology #object-oriented

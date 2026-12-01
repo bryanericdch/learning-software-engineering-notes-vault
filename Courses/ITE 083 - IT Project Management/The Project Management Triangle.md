@@ -18,3 +18,6 @@ Therefore, **scope management will be one of your most important responsibilitie
 
 Related link:
 [[ITE 083 - M01]]
+
+tags
+#project-management #essentials

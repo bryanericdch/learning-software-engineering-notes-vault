@@ -41,3 +41,6 @@ It helps you justify why each feature exists and determine whether the system ha
 
 -----------------
 [[ITE 083 - M02]]
+
+tags
+#project-management #analysis

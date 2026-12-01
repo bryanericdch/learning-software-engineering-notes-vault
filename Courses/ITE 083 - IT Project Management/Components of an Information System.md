@@ -13,3 +13,6 @@ A PM must evaluate the entire environment in which the software will operate, no
 
 Related link:
 [[ITE 083 - M02]]
+
+tags
+#project-management #main-lesson 

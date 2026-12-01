@@ -38,3 +38,6 @@ These classifications are illustrative. The actual priorities must depend on val
 
 Related link:
 [[ITE 083 - M01]]
+
+tags
+#project-management #situational-exercise #assessment

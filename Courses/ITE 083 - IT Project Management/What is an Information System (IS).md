@@ -10,3 +10,6 @@ Your proposed system should not merely store data. It should produce useful info
 
 Related link:
 [[ITE 083 - M02]]
+
+tags
+#project-management #main-lesson 

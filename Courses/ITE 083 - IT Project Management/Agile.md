@@ -7,3 +7,6 @@ Not every Agile approach uses sprints; Scrum is a common framework that does.
 
 Related Link:
 [[ITE 083 - M01]]
+
+tags
+#project-management #essentials

@@ -39,6 +39,8 @@ This is a supplementary coaching checklist, not a formal framework from your mod
 Use it when creating task assignments, conducting meetings, preparing recovery plans and resolving technical problems.
 
 
+---
+# [[AS-IS and TO-BE analysis]]
 
 
 
@@ -46,3 +48,6 @@ Use it when creating task assignments, conducting meetings, preparing recovery p
 
 Related link/s:
 [[ITE 083 - IT Project Management Modules]]
+
+tags 
+#project-management 
