@@ -23,4 +23,55 @@ Documentation and software development are interdependent.
 
 Imagine that your documentation members finish the system design, but your developers later discover that the AI implementation must change.
 
-If the documentation follows a rigid sequential process independently of development, the two teams may produce inconsistent
+If the documentation follows a rigid sequential process independently of development, the two teams may produce inconsistent outputs.
+
+![[Pasted image 20261201232557.png]]
+
+A more appropriate description of your proposed hybrid approach would be:
+**Predictive academic project governance combined with adaptive software development and synchronized documentation.**
+
+
+#### Mistake 2 — Recommending a solution without facilitating the conflict
+You provided a recommendation, but you did not explain how you would resolve the disagreement between members.
+
+A PM must not only identify a good solution. The PM must also help the team understand, agree on, and implement that solution.
+
+You should listen to both sides, identify their underlying concerns, compare the approaches objectively, and establish a shared workflow.
+
+
+#### Mistake 3 — No methodology implementation plan
+You identified a hybrid approach but did not establish:
+- Iteration length
+- Academic approval milestones.
+- Documentation update procedures.
+- Responsibilities
+- Change management procedures
+- Progress reporting and review frequency.
+
+Without these, hybrid development could become two disconnected workflows rather than one coordinated methodology.
+
+
+
+## A better hybrid approach
+![[Pasted image 20261201233026.png]]
+
+
+#### What a 10/10 answer could look like
+First, I would conduct a meeting to understand why the documentation members prefer Waterfall and why the developers prefer Agile.
+
+We would compare both approaches based on academic requirements, technical uncertainty, requirement stability, team capability and stakeholder feedback.
+
+I would recommend a hybrid methodology that follows structured academic milestones while allowing iterative software development.
+
+We would establish development iterations, regular reviews, documentation updates and a change management procedure to ensure that all deliverables remain consistent.
+
+Within five days, we would prepare a justified methodology proposal, including a visual workflow, team responsibilities, advantages, limitations and implementation procedures, for our adviser's review.
+
+**Lesson to remember: Choosing a methodology is a decision. Establishing how the team will use it is project management.**
+
+
+
+
+---
+[[ITE 083 - M02]]
+
