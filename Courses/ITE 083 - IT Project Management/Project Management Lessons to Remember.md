@@ -8,13 +8,6 @@
 - #### Scenario: [[The Approaching Deadline]]
 	**When everything feels urgent, prioritize the tasks that unblock other tasks.**
 
-- #### Scenario: [[The Rejected Title Proposal]]
-	1. **Effort does not determine priority.**
-	2. **Delegate based on competence as well as preference.**
-	3. **Always establish checkpoints before the actual deadline.**
-	4. **Assess the consequences of changes before implementing them.**
-	5. **Maintain a primary strategy and a contingency strategy when appropriate.**
-
 - #### Scenario: [[The Solution Without a Problem]]
 	**Start with the problem, evaluate the solution, and then validate the technology.**
 
@@ -31,3 +24,7 @@
 
 Related link/s:
 [[ITE 083 - IT Project Management Modules]]
+
+
+#LesssonsToRemember
+
