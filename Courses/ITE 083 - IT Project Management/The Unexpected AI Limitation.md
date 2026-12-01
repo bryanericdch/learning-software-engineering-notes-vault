@@ -104,3 +104,15 @@ Don't wait until the technical problem is fixed before correcting unsupported st
 
 **Proposed three-week recovery plan**
 ![[Pasted image 20261201174006.png]]
+
+
+### What a 10/10 answer could look like
+I would classify the inaccurate medical questions as a critical quality issue and reject any suggestion to conceal them.
+
+I would assign our technical members to investigate the root cause and evaluate possible corrective approaches before committing to a full replacement. We would assess each option based on accuracy, implementation complexity, cost, available data and schedule impact.
+
+I would establish a decision checkpoint by the end of the first week and select the most feasible approach supported by testing evidence.
+
+Our documentation members would immediately revise unsupported claims, while our researchers coordinate with qualified medical instructors to establish appropriate validation criteria.
+
+We would reserve the remaining two weeks for implementation, integration, testing and presentation preparation. If we cannot meet the quality criteria, I would consult our adviser and revise the scope rather than conceal the limitations.
