@@ -1,0 +1,4 @@
+Your approved system relies on AI-generated medical practice questions. During development, your AI developer discovers that the model frequently generates medically incorrect questions. Your documentation already describes the AI as a reliable quiz generator. You have three weeks before the prototype presentation. One member suggests ignoring the errors because the panel might not notice. Another suggests replacing the entire AI implementation.
+**How would you assess the situation, coordinate your team, determine an appropriate solution and protect the project's quality and schedule?**
+
+I will assess 
