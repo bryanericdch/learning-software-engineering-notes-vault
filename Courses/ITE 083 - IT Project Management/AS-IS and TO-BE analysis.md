@@ -32,3 +32,12 @@ These are **hypotheses, not verified research findings.** Your team would need t
 Once validated, your team can establish objectives and propose appropriate system features.
 ![[Pasted image 20261201160110.png]]
 
+This connection between problems, objectives, requirements, implementation, and evaluation is related to a professional practice called **requirements traceability**.
+
+It helps you justify why each feature exists and determine whether the system has achieved its original purpose.
+
+
+
+
+-----------------
+[[ITE 083 - M02]]
