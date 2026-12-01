@@ -33,3 +33,29 @@ This demonstrates more structured planning than your initial Module 1 responses.
 You immediately focused on the possibility of replacing the AI implementation.
 
 However, you haven't established why the AI produces incorrect questions.
+Possible causes include:
+
+| Potential root cause          | Possible corrective action                     |
+| ----------------------------- | ---------------------------------------------- |
+| Inadequate prompts            | Improve prompt design                          |
+| Unreliable learning materials | Use qualified, verified sources                |
+| Lack of relevant context      | Introduce retrieval-augmented generation (RAG) |
+| Unsuitable AI model           | Evaluate alternative models                    |
+| No validation mechanism       | Introduce instructor review                    |
+| Errors in application logic   | Debug the AI integration                       |
+Replacing the entire implementation may be unnecessary if the problem can be corrected through a smaller intervention.
+
+**Diagnose first. Replace only when justified**
+
+
+#### Mistake 2 — Training your own AI model may introduce greater complexity
+`If the impact is large, I suggest to train our own AI model focused on the medical field.`
+
+This is the biggest technical concern in your answer.
+
+Training a custom model is not automatically a safer or easier alternative to replacing an existing model.
+
+It may require substantial datasets, computing resources, specialized AI knowledge, development time, evaluation and qualified medical supervision.
+
+Consider the following options before committing.![[Pasted image 20261201172621.png]]
+
