@@ -81,3 +81,4 @@ Whenever you encounter an unfamiliar management problem, remember **APEM**.
 
 Related link:
 [[ITE 083 - M01]]
+[[Project Management Habits, Frameworks, and Checklists]]
