@@ -20,3 +20,5 @@ Controlling does not mean controlling your members as people. It means controlli
 Related links:
 [[ITE 083 - M01]]
 
+tags
+#project-management #main-lesson 

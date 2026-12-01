@@ -19,3 +19,6 @@ Remember: **The charter establishes the project; the plan guides its execution.*
 
 Related link:
 [[ITE 083 - M01]]
+
+tags
+#project-management #essentials

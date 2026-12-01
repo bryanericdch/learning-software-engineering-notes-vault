@@ -30,3 +30,6 @@ It includes research, documentation, planning, development, testing, and present
 
 Related link:
 [[ITE 083 - M01]]
+
+tags
+#project-management #main-lesson

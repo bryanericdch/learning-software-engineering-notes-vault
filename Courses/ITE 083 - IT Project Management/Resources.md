@@ -18,3 +18,6 @@ For instance, proposing an AI model that requires expensive computing hardware w
 
 Related link:
 [[ITE 083 - M01]]
+
+tags
+#project-management #essentials

@@ -8,3 +8,6 @@ A WBS helps you identify all necessary work, allocate responsibilities, estimate
 
 Related link:
 [[ITE 083 - M01]]
+
+tags
+#project-management #essentials

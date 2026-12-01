@@ -27,3 +27,6 @@ This allows you to identify problems early without constantly asking individual 
 
 Related link:
 [[ITE 083 - M01]]
+
+tags
+#project-management #main-lesson 

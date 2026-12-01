@@ -16,4 +16,17 @@
 4. **Synchronize development and documentation**
 	A hybrid approach still requires coordinated workflows.
 5. **Strategy must become action**
-	Every major decision needs responsibilities, deadlines, outputs and v
+	Every major decision needs responsibilities, deadlines, outputs and verification.
+
+
+
+
+
+
+
+
+Related links
+[[ITE 083 - IT Project Management Modules]]
+
+tags
+#key-lessons 

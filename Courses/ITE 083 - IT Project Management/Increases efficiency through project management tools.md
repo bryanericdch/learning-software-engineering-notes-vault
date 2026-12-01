@@ -13,3 +13,6 @@ The best tool is the one your entire team consistently uses. A sophisticated too
 
 Related link:
 [[ITE 083 - M01]]
+
+tags
+#project-management #main-lesson 

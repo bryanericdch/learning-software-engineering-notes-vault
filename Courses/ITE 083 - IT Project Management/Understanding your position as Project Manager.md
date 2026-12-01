@@ -24,3 +24,6 @@ A PM can also contribute technical work, especially in a small student team. How
 
 Related Links:
 [[ITE 083 - M01]]
+
+tags
+#project-management #main-lesson 

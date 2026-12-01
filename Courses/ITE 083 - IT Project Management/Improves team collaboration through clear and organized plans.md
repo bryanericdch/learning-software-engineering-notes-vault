@@ -21,3 +21,6 @@ Your team can now work toward a shared goal without unnecessarily duplicating ef
 
 Related link:
 [[ITE 083 - M01]]
+
+tags
+#project-management #main-lesson 

@@ -15,3 +15,6 @@ Your responsibility is to evaluate proposed changes before accepting them. Not e
 
 Related link:
 [[ITE 083 - M01]]
+
+tags
+#project-management #essentials

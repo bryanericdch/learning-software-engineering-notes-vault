@@ -9,3 +9,8 @@
 [[Project Management Lessons to Remember]]
 [[Project Management Assessment Key Lessons]]
 
+
+
+tags
+#project-management #compilation
+

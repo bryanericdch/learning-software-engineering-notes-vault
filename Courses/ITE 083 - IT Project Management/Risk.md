@@ -18,3 +18,6 @@ A proactive PM develops preventive measures before these become serious problems
 
 Related link:
 [[ITE 083 - M01]]
+
+tags
+#project-management #essentials

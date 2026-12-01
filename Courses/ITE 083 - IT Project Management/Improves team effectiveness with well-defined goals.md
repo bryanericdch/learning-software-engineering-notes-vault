@@ -16,3 +16,6 @@ Start with the problem, not the technology.
 
 Related link:
 [[ITE 083 - M01]]
+
+tags
+#project-management #main-lesson 
