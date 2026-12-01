@@ -1,0 +1,16 @@
+- #### Scenario: [[The Inactive Member]]
+	**Be empathetic toward the person, but remain accountable to the project.**
+	Empathy and accountability should coexist.
+
+- #### Scenario: [[The Overambitious Project]]
+	
+
+- #### Scenario: [[The Solution Without a Problem]]
+	**Start with the problem, evaluate the solution, and then validate the technology.**
+
+- #### Scenario: [[The Unexpected AI Limitation]]
+	**The most advanced technical solution is not necessarily the most appropriate solution.**
+
+- #### Scenario: [[The Methodology Conflict]]
+	**Choosing a methodology is a decision. Establishing how the team will use it is project management.**
+
