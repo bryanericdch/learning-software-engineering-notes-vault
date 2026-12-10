@@ -13,4 +13,6 @@ A persuasive pitch is supported by evidence, not just enthusiasm.
 
 
 ---------
-[[ITE]]
+[[ITE 083 - M03]]
+[[What is a stakeholder]]
+#project-management #essentials 
