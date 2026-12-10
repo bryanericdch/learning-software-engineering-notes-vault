@@ -2,3 +2,4 @@ A stakeholder is a person or organization that can influence a project, particip
 
 Stakeholders are not limited to your clients or users.
 
+ 
