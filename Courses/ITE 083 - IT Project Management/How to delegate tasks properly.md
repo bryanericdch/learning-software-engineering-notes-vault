@@ -50,4 +50,11 @@ Notice how the assigned member now understands not only what to do, but why the 
 
 
 
-[[To be developed]]
+
+
+
+
+
+-----------
+[[ITE 083 - M03]]
+#project-management #roles #main-lesson 
