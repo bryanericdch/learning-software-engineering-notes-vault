@@ -8,3 +8,25 @@ Your capstone requires AI integration, which makes technical and data feasibilit
 
 
 ## [[The TELOS feasibility framework]]
+
+
+### When should you conduct a feasibility study?
+Formal feasibility studies are particularly useful for projects requiring significant resources.
+Smaller or familiar projects may require less extensive investigation.
+
+For your capstone, I strongly recommend at least a preliminary feasibility assessment for every serious proposal.
+
+A small Proof of Concept, introduced in Module 2, can help investigate high-risk technical assumptions without building an entire application.
+
+**Never confuse technical possibility with project feasibility.**
+
+
+
+
+
+
+-------------------
+[[ITE 083 - M03]]
+#project-management #main-lesson 
+
+
