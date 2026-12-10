@@ -27,3 +27,9 @@ For instance, your backend lead can be accountable for the backend architecture,
 
 If you make yourself accountable for every individual activity, you may become a bottleneck.
 
+
+
+
+-------------------
+[[ITE 083 - M03]]
+#project-management #roles #tool
