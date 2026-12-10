@@ -16,3 +16,22 @@ Suppose you assign a member to investigate related literature.
 | Write at least three pages     | Provide a coherent synthesis instead of copied descriptions                  |
 | Ensure the sources are correct | Verify publication details and accurately represent each source              |
 The number of pages or articles does not necessarily determine the quality of a research deliverable.
+
+
+
+#### Applying quality criteria to software
+The acceptance checklist for a login feature could include:
+![[Pasted image 20261211032410.png]]
+
+For an AI-integrated system, include separate quality criteria for the AI feature’s performance and limitations.
+Quality standards must be established before evaluation, not adjusted afterward just to make the system pass.
+
+
+
+
+
+
+---------------------
+[[ITE 083 - M03]]
+#project-management #main-lesson #criteria
+
