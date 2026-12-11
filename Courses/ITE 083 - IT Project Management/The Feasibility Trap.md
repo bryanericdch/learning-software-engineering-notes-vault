@@ -15,3 +15,5 @@ For example, your team could solve its dataset problem by collecting images inde
 ![[Pasted image 20261211225614.png]]
 
 hello mobile
+is gitsync working? 
+test test
