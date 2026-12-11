@@ -13,3 +13,5 @@ You correctly recognized that resolving technical feasibility does not automatic
 
 For example, your team could solve its dataset problem by collecting images independently, but that decision could introduce other problems.
 ![[Pasted image 20261211225614.png]]
+
+hello mobile
