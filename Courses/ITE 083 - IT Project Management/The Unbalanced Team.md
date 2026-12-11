@@ -32,4 +32,38 @@ You accounted for all five members and recognized that people in a small capston
 
 
 #### D. You recognized that quality is everyone’s responsibility
-	I say we all can be QA, but as a PM
+	I say we all can be QA, but as a PM, I can mainly take that role as my
+	secondary responsibility.
+
+Serving as QA lead may also help you maintain visibility over the project’s actual technical progress.
+The only caution is that you should distinguish between coordinating quality assurance and personally conducting every test.
+
+
+
+### **Your mistakes and areas for improvement**
+#### Mistake 1 — Assigning backend development without fully assessing suitability
+You assessed the two frontend candidates to determine who should receive the frontend role, but then assigned backend development to the remaining person.
+
+What if neither has sufficient backend experience?
+
+What if the person who is less qualified for frontend development is also unsuitable for backend development?
+
+Role allocation should not simply be a process of elimination.
+
+| Allocation method                                  | Potential consequence                   |
+| -------------------------------------------------- | --------------------------------------- |
+| Assign the remaining role to the remaining member  | Skills may not match the responsibility |
+| Assess each candidate against all required roles   | Better overall competency alignment     |
+| Establish training and support for identified gaps | Builds capability while managing risk   |
+You can still make your proposed assignment, but it should be conditional on evidence that the member can perform or realistically learn the role.
+
+
+#### Mistake 2 — Assigning a high-risk role without a support plan
+Your AI engineer has limited programming experience. Since AI integration is mandatory for your capstone, this is a potentially critical dependency.
+
+Rather than denying the member that opportunity, I would establish a development plan.
+![[Pasted image 20261211185804.png]]
+This supports the member’s growth without exposing the entire project to unnecessary risk.
+
+
+#### Mistake 3 — 
