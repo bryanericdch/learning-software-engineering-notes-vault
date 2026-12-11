@@ -1,0 +1,3 @@
+Your team proposes an innovative AI-powered environmental monitoring system. Your adviser likes the concept, and your developers believe they can create the application. However, there is no confirmed dataset appropriate for the essential AI feature. Collecting data yourselves may take six weeks, and one member suggests using an available dataset that measures something different. You have seven days to present a convincing feasibility report.
+**How would you organize the feasibility investigation, establish decision criteria, delegate tasks, and decide whether to continue, revise or abandon the concept?**
+	``
