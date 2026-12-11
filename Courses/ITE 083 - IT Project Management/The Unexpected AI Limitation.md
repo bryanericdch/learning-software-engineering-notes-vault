@@ -125,4 +125,4 @@ We would reserve the remaining two weeks for implementation, integration, testin
 
 
 [[ITE 401 - M02]]
-#project-management #situational-exercise #assessment 
+#project-management #situational-exercise #assessment #LesssonsToRemember 

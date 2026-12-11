@@ -84,4 +84,4 @@ Related link:
 [[Project Management Habits, Frameworks, and Checklists]]
 
 tags
-#project-management #situational-exercise #assessment
+#project-management #situational-exercise #assessment #LesssonsToRemember 

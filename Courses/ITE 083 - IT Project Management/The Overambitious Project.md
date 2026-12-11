@@ -40,4 +40,4 @@ Related link:
 [[ITE 083 - M01]]
 
 tags
-#project-management #situational-exercise #assessment
+#project-management #situational-exercise #assessment #LesssonsToRemember 

@@ -106,3 +106,14 @@ I would distribute frontend, backend, research and documentation responsibilitie
 To avoid relying on one programmer, I would establish backup responsibilities, knowledge-sharing sessions and shared technical documentation.
 
 Within five days, we would produce a competency matrix, role assignments, a RACI matrix and an initial development plan for our adviser.
+
+
+**Lesson to remember: Assign roles based on both current capability and future potential, but manage the risks associated with skill gaps.**
+
+
+
+
+-----------------
+[[ITE 083 - M03]]
+[[Project Management Lessons to Remember]]
+#project-management #situational-exercise #assessment #LesssonsToRemember 

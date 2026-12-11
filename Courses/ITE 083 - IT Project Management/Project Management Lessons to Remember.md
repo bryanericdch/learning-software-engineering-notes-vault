@@ -17,8 +17,8 @@
 - #### Scenario: [[The Methodology Conflict]]
 	**Choosing a methodology is a decision. Establishing how the team will use it is project management.**
 
-
-
+- #### Scenario: [[The Unbalanced Team]]
+	**Assign roles based on both current capability and future potential, but manage the risks associated with skill gaps.**
 
 
 

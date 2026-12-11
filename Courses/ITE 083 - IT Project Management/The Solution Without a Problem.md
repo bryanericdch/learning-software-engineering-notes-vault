@@ -79,4 +79,4 @@ We would then allocate the remaining time to refining the proposal, completing d
 
 ---------
 [[ITE 083 - M02]]
-#project-management #situational-exercise #assessment 
+#project-management #situational-exercise #assessment #LesssonsToRemember 
