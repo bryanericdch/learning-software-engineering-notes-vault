@@ -66,4 +66,43 @@ Rather than denying the member that opportunity, I would establish a development
 This supports the member’s growth without exposing the entire project to unnecessary risk.
 
 
-#### Mistake 3 — 
+#### Mistake 3 — Overlapping systems analysis responsibilities
+You assigned systems analysis as a secondary responsibility to two members.
+
+This is not inherently wrong. However, you should clarify their boundaries.
+
+| Role          | Recommended systems analysis responsibility                          |
+| ------------- | -------------------------------------------------------------------- |
+| Documentation | Analyze user needs, requirements and workflows                       |
+| AI engineer   | Analyze AI feasibility, technical requirements and model limitations |
+Both member contribute to analysis, but one should own the consolidated system requirements document.
+Remember our RACI framework: multiple people can perform or contribute to an activity, but accountability must be clear.
+
+
+#### Mistake 4 — No backup plan or five-day schedule
+The scenario specifically states that your strongest programmer is already overloaded and your adviser expects an initial development plan within five days.
+
+Your answer did not explain how you would prevent the project from becoming dependent on that programmer or how you would meet that deadline.
+
+This is the primary reason you did not score higher.
+
+
+### A better approach
+
+| Day | Activity                                                       | Expected output                             |
+| --- | -------------------------------------------------------------- | ------------------------------------------- |
+| 1   | Assess members’ skills, interests and availability             | Competency matrix                           |
+| 2   | Discuss proposed roles and identify skill gaps                 | Provisional role assignment                 |
+| 3   | Establish training, mentoring and backup responsibilities      | Skills development plan                     |
+| 4   | Define responsibilities, initial deliverables and dependencies | RACI matrix and initial work plan           |
+| 5   | Review the plan with the team                                  | Team role document for adviser consultation |
+#### What a 10/10 answer could look like
+I would assess each member's competencies, interests, availability and growth potential before assigning roles. I would discuss the project's required responsibilities with the team and establish provisional assignments based on overall suitability.
+
+I would allow the interested member to pursue AI engineering, provided that we establish technical support, an initial Proof of Concept and an early competency checkpoint.
+
+I would distribute frontend, backend, research and documentation responsibilities according to demonstrated capabilities rather than preference alone. I would serve as the QA coordinator while ensuring that everyone contributes to testing.
+
+To avoid relying on one programmer, I would establish backup responsibilities, knowledge-sharing sessions and shared technical documentation.
+
+Within five days, we would produce a competency matrix, role assignments, a RACI matrix and an initial development plan for our adviser.
