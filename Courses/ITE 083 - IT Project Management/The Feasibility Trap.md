@@ -13,3 +13,25 @@ You correctly recognized that resolving technical feasibility does not automatic
 
 For example, your team could solve its dataset problem by collecting images independently, but that decision could introduce other problems.
 ![[Pasted image 20261211225614.png]]
+This demonstrates holistic project management thinking.
+
+
+#### B. You introduced a Proof of Concept
+A PoC can help your team establish whether an alternative AI implementation has sufficient potential before investing in full development.
+
+
+#### C. You established an abandonment condition
+	A maximum number of 2 revisions will only be done before we abandon
+	the concept.
+Your intention here is good.
+
+Your trying to prevent the team from endlessly revising an infeasible proposal and wasting valuable time and resources.
+
+This demonstrates an awareness of opportunity cost and contingency planning.
+
+
+## Your mistakes
+#### **Mistake 1 — Changing scope before fully investigating the data problem**
+You immediately considered a scope revision.
+
+However,  you haven’t yet determined why appropriate data is unavailable or whether the original o
