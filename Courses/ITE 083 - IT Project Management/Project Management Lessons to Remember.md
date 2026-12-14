@@ -23,6 +23,9 @@
 - #### Scenario: [[The Feasibility Trap]]
 	**Establish stop conditions based on evidence and feasibility, not arbitrary numbers of attempts.**
 
+- #### Scenario: [[The False Progress Report]]
+	**Progress must be demonstrated through evidence, and project scope must not be altered merely to make incomplete work appear complete.**
+
 
 Related link/s:
 [[ITE 083 - IT Project Management Modules]]

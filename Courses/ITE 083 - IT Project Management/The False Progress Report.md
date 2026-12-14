@@ -70,8 +70,36 @@ However, you did not specify what the criteria would be.
 
 For this scenario, an appropriate starting point would be:
 
-| Deliverable         | Acceptance criteria                                                   |
-| ------------------- | --------------------------------------------------------------------- |
-| AI component        | Tested on representative data against agreed performance requirements |
-| Backend integration | Successfully receives and processes the AI output                     |
-| Inte                |                                                                       |
+| Deliverable              | Acceptance criteria                                                                 |
+| ------------------------ | ----------------------------------------------------------------------------------- |
+| AI component             | Tested on representative data against agreed performance requirements               |
+| Backend integration      | Successfully receives and processes the AI output                                   |
+| Integrated workflow      | Demonstrates the essential end-to-end functionality                                 |
+| Manuscript               | Accurately reflects approved requirements, current design and implementation status |
+| Technical demonstrations | Reproducible, with known limitations disclosed                                      |
+
+#### **Mistake 4 — No schedule or presentation readiness decision**
+The team has days remaining.
+
+Your answer does not establish internal deadlines, progress checkpoints, or what happens if the critical issues cannot be resolved.
+
+You should also distinguish between a **progress consultation** and a **final acceptance demonstration**.
+Incomplete work can be presented during a progress consultation if its status and limitations are accurately disclosed.
+![[Pasted image 20261214140555.png]]
+
+### What a 10/10 answer could look like
+I would conduct an immediate status audit and request actual demonstrations, test results and supporting documentation instead of relying on reported completion percentages.
+I would identify the root causes of the inconsistent progress reports and establish a shared Definition of Done for the team.
+I would assign the AI engineer to evaluate the model using representative data, the backend engineer to investigate the integration problem, and the documentation member to correct discrepancies between the approved requirements and current implementation.
+I would establish measurable acceptance criteria, daily progress checkpoints and an integration review before the consultation.
+As PM and QA coordinator, I would verify the essential deliverables with appropriate independent technical review.
+Features that do not satisfy the criteria would remain marked as incomplete.
+During the consultation, we would demonstrate verified functionality and transparently disclose unresolved issues and our recovery plan.
+
+
+**Lesson to remember: Progress must be demonstrated through evidence, and project scope must not be altered merely to make incomplete work appear complete.**
+
+
+-------------------
+[[ITE 083 - M03]]
+#project-management #situational-exercise #assessment 
