@@ -34,4 +34,40 @@ This demonstrates an awareness of opportunity cost and contingency planning.
 #### **Mistake 1 — Changing scope before fully investigating the data problem**
 You immediately considered a scope revision.
 
-However,  you haven’t yet determined why appropriate data is unavailable or whether the original o
+However,  you haven’t yet determined why appropriate data is unavailable or whether the original problem can be solved through alternative means.
+
+Possible options include:
+
+| Alternative                     | What to investigate                                          |
+| ------------------------------- | ------------------------------------------------------------ |
+| Find other datasets             | Relevance, quality and accessibility                         |
+| Collect original data           | Cost, duration and representativeness                        |
+| Use a suitable pretrained model | Performance on target conditions                             |
+| Modify the AI approach          | Whether it still addresses the original objective            |
+| Narrow the project scope        | Whether meaningful user value is retained                    |
+| Abandon the proposal            | Whether essential feasibility conditions cannot be satisfied |
+You should investigate alternatives before concluding that a scope change is necessary.
+
+The dataset suggested by your member measures something different. You must establish whether it is actually relevant to the intended AI task rather than use it merely because it is available.
+
+
+#### **Mistake 2 — An arbitrary limit of two revisions**
+This is the most interesting weakness in your answer.
+
+A maximum of two revisions can be useful as a time-management rule, but the **number of revisions alone should not determine whether a project is abandoned.**
+
+Consider these situations:
+
+| Situation                                                                       | Better decision           |
+| ------------------------------------------------------------------------------- | ------------------------- |
+| First revision reveals an irreversible feasibility blocker                      | Stop immediately          |
+| Second revision demonstrates strong potential and only needs a minor adjustment | Consider continuing       |
+| Several revisions produce no measurable improvement                             | Reassess or abandon       |
+| Investigation exceeds the allocated time and resources                          | Conduct a decision review |
+A better approach would be to establish evidence-based stop conditions.
+
+For example:
+- The essential dataset cannot be obtained.
+- The PoC fails to demonstrate the necessary technical capability.
+- The proposed changes eliminate the project’s core value
+- Reqquired
