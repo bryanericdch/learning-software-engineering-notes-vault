@@ -29,5 +29,20 @@ That is appropriate delegation.
 
 
 ## Your mistakes
-###
+#### **Mistake 1 — Removing unimplemented features from the manuscript**
+	Revise the manuscript and remove the features that are not implemented.
 
+I would be careful with this decision.
+
+There is a significant difference between:
+- A proposed feature that has not yet been implemented.
+- A feature that is no longer within the approved scope.
+- A feature that is falsely described as completed.
+
+Not all unimplemented features should be removed.
+
+| Feature situation                    | Appropriate documentation action         |
+| ------------------------------------ | ---------------------------------------- |
+| Approved feature not yet implemented | Retain and identify as pending           |
+| Feature implemented but not verified | Identify as implemented, testing pending |
+| Feature rejected or formally remove  |                                          |
