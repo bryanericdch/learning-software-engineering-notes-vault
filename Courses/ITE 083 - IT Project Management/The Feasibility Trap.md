@@ -90,3 +90,17 @@ You should have established individual responsibilities and measurable outputs.
 ### What a 10/10 answer could look like
 I would classify the unavailable dataset as a critical technical feasibility risk. I would not approve the suggested substitute dataset until its relevance to our actual objectives had been established.
 I would assigned the research member to investigate data sources and collection alternatives, while the AI and backend engineers evaluate alternative implementations and conduct a limited Proof of Concept.
+We would establish decision criteria based on dataset suitability, AI capability, project value and the five TELOS dimensions.
+I would review preliminary findings after two days and establish a decision checkpoint on Day 5. We would continue, revise or abandon the concept according to the evidence and remaining resources.
+I would limit further revisions through agreed time and resource constraints while reserving the final two days for documentation and review.
+
+
+**Lesson to remember: Establish stop conditions based on evidence and feasibility, not arbitrary numbers of attempts.**
+
+
+
+
+
+-----------------
+[[ITE 083 - M03]]
+#project-management #situational-exercise #assessment 

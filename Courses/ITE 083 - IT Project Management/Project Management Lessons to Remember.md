@@ -20,6 +20,8 @@
 - #### Scenario: [[The Unbalanced Team]]
 	**Assign roles based on both current capability and future potential, but manage the risks associated with skill gaps.**
 
+- #### Scenario: [[The Feasibility Trap]]
+	**Establish stop conditions based on evidence and feasibility, not arbitrary numbers of attempts.**
 
 
 Related link/s:
