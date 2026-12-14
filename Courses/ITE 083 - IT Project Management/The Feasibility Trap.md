@@ -70,4 +70,23 @@ For example:
 - The essential dataset cannot be obtained.
 - The PoC fails to demonstrate the necessary technical capability.
 - The proposed changes eliminate the project’s core value
-- Reqquired
+- Required resources exceed the team’s capacity.
+- Continuing would compromise other critical deadlines.
+
+Your two-revision limit could serve as a supplementary guardrail, but not as the sole decision criterion.
+
+
+#### **Mistake 3 — No delegation, deliverables, or investigation schedule**
+You explained what you would investigate but not who would investigate it.
+Remember, the team has seven days to submit a feasibility report.
+You should have established individual responsibilities and measurable outputs.
+
+##### A better seven-day investigation plan
+![[Pasted image 20261214131444.png]]
+
+#### Decision framework
+![[mermaid-diagram.png]]
+
+### What a 10/10 answer could look like
+I would classify the unavailable dataset as a critical technical feasibility risk. I would not approve the suggested substitute dataset until its relevance to our actual objectives had been established.
+I would assigned the research member to investigate data sources and collection alternatives, while the AI and backend engineers evaluate alternative implementations and conduct a limited Proof of Concept.
