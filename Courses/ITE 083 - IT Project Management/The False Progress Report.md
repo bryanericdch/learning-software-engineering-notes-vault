@@ -41,8 +41,37 @@ There is a significant difference between:
 
 Not all unimplemented features should be removed.
 
-| Feature situation                    | Appropriate documentation action         |
-| ------------------------------------ | ---------------------------------------- |
-| Approved feature not yet implemented | Retain and identify as pending           |
-| Feature implemented but not verified | Identify as implemented, testing pending |
-| Feature rejected or formally remove  |                                          |
+| Feature situation                               | Appropriate documentation action         |
+| ----------------------------------------------- | ---------------------------------------- |
+| Approved feature not yet implemented            | Retain and identify as pending           |
+| Feature implemented but not verified            | Identify as implemented, testing pending |
+| Feature rejected or formally removed from scope | Revise the relevant documentation        |
+| Feature falsely described as functional         | Immediately correct the inaccurate claim |
+Removing a required feature from documentation simply because it hasn’t been developed could conceal a scope deficiency.
+
+If the feature is no longer feasible, evaluate its impact and obtain any necessary approval before modifying the project’s agreed scope.
+
+#### **Mistake 2 — No investigation of the inaccurate progress reports**
+You addressed the technical consequences, but not the cause of the inaccurate reporting.
+
+The developer may genuinely believe the AI is 90% complete because most of the code has been written. The documentation member may believe that the design is complete because the required diagrams are finished.
+
+The reports may reflect different interpretations of completion rather than intentional dishonesty.
+
+As PM, you should establish a shared definition of completion before addressing individual accountability.
+![[Pasted image 20261214135955.png]]
+
+Don’t automatically assume that a member is lying. Determine whether your team has inconsistent reporting standards, inadequate verification, or an actual accountability problem.
+
+
+#### **Mistake 3 — No concrete acceptance criteria**
+You mentioned having a working deliverable and criteria, which is good.
+However, you did not specify what the criteria would be.
+
+For this scenario, an appropriate starting point would be:
+
+| Deliverable         | Acceptance criteria                                                   |
+| ------------------- | --------------------------------------------------------------------- |
+| AI component        | Tested on representative data against agreed performance requirements |
+| Backend integration | Successfully receives and processes the AI output                     |
+| Inte                |                                                                       |
