@@ -19,6 +19,20 @@
 	Every major decision needs responsibilities, deadlines, outputs and verification.
 
 
+### [[ITE 083 - M03]]
+1. **Interest fuels growth, but capability determines readiness.**
+	Support members’ preferred roles through training, mentoring and early checkpoints.
+2. **Avoid delegation by elimination.**
+	Assess whether a person is suitable for a responsibility before assigning it.
+3. **Feasibility requires evidence.**
+	Base continuation and abandonment decisions on clear criteria.
+4. **Incomplete does not mean out of scope.**
+	Distinguish implementation status from approved project requirements.
+5. **Everyone contributes to quality, but ownership must be clear.**
+	Establish QA coordination and independent verification.
+6. **A decision is not yet an execution plan.**
+	Define owners, deadlines, deliverables, acceptance criteria and contingencies.
+
 
 
 
